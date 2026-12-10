@@ -88,14 +88,14 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the configuration and the Constitution parser and chose the acts. No model wrote, summarised or transformed legal text: the text is parsed by deterministic code.
+- An AI model wrote the configuration and the Constitution parser and chose the acts. No model wrote, summarised or transformed legal text: the text is parsed by deterministic code.
 - Penal Code: none at data-build time; units are parsed by code from the published page.
 - Children's Protection and Welfare Act: none at data-build time; units are parsed by code from the published page.
 - Arbitration Act: none at data-build time; units are parsed by code from the published page.
@@ -110,7 +110,7 @@ the PDF is a Gazette scan the layer is the publisher's OCR and keeps its errors)
 `Text-source:`, `Source-sha256:` (of the PDF) and `In-force-basis:`. The Constitution and its two commencement Orders
 were first read from WIPO Lex and then corrected (`Kind: correction`) to the Government of Lesotho's copy of the same
 version. The scripts are in `lesotho-acq/tools` (`ecolex.py`, `faolex_dl.py`, `wipo_dl.py`, `extract.py`,
-`build_items.py`, `addlaw.py`, `correct.py`); they were written by Claude Code (Claude Opus 5.5). No model wrote or
+`build_items.py`, `addlaw.py`, `correct.py`); they were written by an AI model (an AI model). No model wrote or
 corrected legal text.
 
 Dates: the commencement the text or the source states; else, for a law that commences on publication, its Gazette day;
@@ -192,7 +192,7 @@ Archive's copy; LesLII, SAFLII and CommonLII answer with a challenge and were no
   business, chieftainship and other personal notices are left out.
 - Every commit carries `Source:`, `Consolidated:` (the archived file), `Source-status: secondary copy (...)`,
   `Text-source:` and `Source-sha256:`. Scripts: `scripts/lesotho-law/runner` (`ls_fetch.py`, `ls_commons.py`,
-  `ls_gazette.py`, `ls_build.py`, `ls_docs.py`), written by Claude Code (Claude Opus 5.5); no model wrote or
+  `ls_gazette.py`, `ls_build.py`, `ls_docs.py`), written by an AI model (an AI model); no model wrote or
   corrected legal text.
 
 Held (33):
