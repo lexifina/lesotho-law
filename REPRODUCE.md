@@ -105,7 +105,7 @@ Model use at data-build time:
 
 LesLII and the other AfricanLII sites now answer with a challenge, so 47 laws were added from copies that
 answer without one: WIPO Lex, FAOLEX (through ECOLEX's listing of Lesotho legislation) and the Government of Lesotho
-(gov.ls). Each law is one file, `<folder>/full-text.md`, read from the PDF's own text layer (no OCR by Lexifina; where
+(gov.ls). Each law is one file, `<kind>/<folder>/full-text.md` (`acts/`, `orders/` or `legal-notices/<year>/`; before 2026-12-17 `<folder>/full-text.md`), read from the PDF's own text layer (no OCR by Lexifina; where
 the PDF is a Gazette scan the layer is the publisher's OCR and keeps its errors). Each commit carries `Source-status:`,
 `Text-source:`, `Source-sha256:` (of the PDF) and `In-force-basis:`. The Constitution and its two commencement Orders
 were first read from WIPO Lex and then corrected (`Kind: correction`) to the Government of Lesotho's copy of the same
