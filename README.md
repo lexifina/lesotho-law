@@ -11,7 +11,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** 575 laws from 1861 to 2025: the Constitution of 1993 as it came into operation, with the two Orders that brought it into force; the Labour Code Order 1992; the Penal Code Act; the Land Acts of 1979 and 2010; and other acts, orders and legal notices on land, water, environment, energy, telecommunications, agriculture, crime and finance, mostly as first published. Six acts from LesLII have per-provision histories (the Money Laundering and Proceeds of Crime Act, 2008 in 5 versions, the Anti-Trafficking in Persons Act, 2011 in 2). Each act's `README.md` lists its provisions; [`data/versions.json`](data/versions.json) lists every version with its source.
 
-Each act has its own folder. The LesLII acts have one file per provision: `anti-trafficking/sec-005.md` is section 5 of the Anti-Trafficking in Persons Act, 2011, the offence of trafficking. Laws read from PDF copies are one file each, `<folder>/full-text.md` (for example `constitution/full-text.md`); Legal Notices split out of the Gazette are in `legal-notices/<year>/<number>-<title>/`; laws from Laws.Africa Commons have one file per section (`interpretation-act-1977/sec-003.md`).
+Each act has its own folder, in a folder for its kind: `acts/`, `orders/`, `proclamations/` and, for laws made by Legal Notice, `legal-notices/<year>/` (until 2026-12-17 these folders were at the top; see [`STRUCTURE.md`](STRUCTURE.md)). The LesLII acts have one file per provision: `acts/anti-trafficking/sec-005.md` is section 5 of the Anti-Trafficking in Persons Act, 2011, the offence of trafficking. Laws read from PDF copies are one file each, `<folder>/full-text.md` (for example `constitution/full-text.md`); Legal Notices split out of the Gazette are in `legal-notices/<year>/<number>-<title>/`; laws from Laws.Africa Commons have one file per section (`acts/interpretation-act-1977/sec-003.md`).
 
 The text is in English, the language Lesotho's laws are published in, as each source prints it (LesLII, the Government of Lesotho, WIPO Lex, FAOLEX, Laws.Africa Commons and the Government Gazette as archived by Gazettes.Africa); text from scanned Gazettes is the source's own text layer and keeps its scanning errors.
 
@@ -19,9 +19,9 @@ The text is in English, the language Lesotho's laws are published in, as each so
 
 | Question | Command |
 | --- | --- |
-| Every change to section 5 of the Anti-Trafficking in Persons Act | `git log -p --word-diff -- anti-trafficking/sec-005.md` |
-| Which law wrote each line of section 5? | `git blame anti-trafficking/sec-005.md` |
-| Every version of the Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- anti-trafficking ':!*/README.md'` |
+| Every change to section 5 of the Anti-Trafficking in Persons Act | `git log -p --word-diff -- acts/anti-trafficking/sec-005.md anti-trafficking/sec-005.md` |
+| Which law wrote each line of section 5? | `git blame acts/anti-trafficking/sec-005.md` |
+| Every version of the Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- acts/anti-trafficking anti-trafficking ':!*/README.md'` |
 | Section 5 as in force on 1 January 2015 | `python tools/on.py 2015-01-01 anti-trafficking sec-005` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add lesotho/national/acts
-python3 tools/law.py show 2026-01-01 lesotho/national/acts/anti-trafficking/sec-005.md
+python3 tools/law.py show 2026-01-01 lesotho/national/acts/acts/anti-trafficking/sec-005.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
