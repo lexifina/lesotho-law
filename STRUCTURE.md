@@ -18,7 +18,8 @@ its own folder, and a few shared folders and files sit beside them.
     title (`legal-notices/2015/copyright-regulations-2015/`, `legal-notices/1992/agricultural-marketing-dairy-products-regulations-1992/`; 30).
 - `constitution/`: the Constitution of Lesotho, 1993, as amended (`constitution/full-text.md`).
 - `data/`: tables the tools read (`laws.csv`, `versions.json`, `commits.csv`, `repo.json`, and `folders.json`, which maps
-  each law folder's name before 2026-12-17 to its path now).
+  each law folder's name before 2026-12-17 to its path now; `paths.json` holds the same map,
+  with the rules for a new law's folder, in the form the shared publisher reads).
 - `tools/`: the build, append, check and reading scripts (`on.py` reads a law on a given day; `layout.py` says where
   each law's folder sits).
 - `vulnerabilities/` and `visualisations/`: each holds only a `README.md`.
